@@ -57,7 +57,7 @@ def load_dataframe():
 
 def write_results(results):
     results_path = get_output_dir() / 'results.txt'
-    results_path.write_text(''.join(results), encoding='utf-8')
+    results_path.write_text(''.join(results), encoding='utf-8', newline='\n')
     if sys.platform == 'win32':
         os.startfile(results_path.resolve())
     elif sys.platform == 'darwin':
